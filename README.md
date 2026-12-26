@@ -5,7 +5,7 @@
 **Бесплатная тестовая версия** · Windows x64 · Android по USB · [English](#english)
 
 <p align="center">
-  <a href="https://github.com/KapOrlov/WirePlay/releases/download/v0.5.15/WirePlay-0.5.15-win64.zip"><img src="images/download.png" width="232" alt="Скачать WirePlay 0.5.15 для Windows x64 · Download WirePlay for Windows"></a>
+  <a href="https://github.com/KapOrlov/WirePlay/releases/download/v0.5.16/WirePlay-0.5.16-win64.zip"><img src="images/download.png" width="232" alt="Скачать WirePlay 0.5.16 для Windows x64 · Download WirePlay for Windows"></a>
 </p>
 
 <p align="center">Распакуйте ZIP целиком и запустите <strong>WirePlay.exe</strong>.<br>
@@ -48,7 +48,9 @@ WirePlay показывает экран телефона на компьюте�
 2. На телефоне включите отладку по USB в настройках разработчика. Подключите телефон кабелем с передачей данных. Разрешите отладку только для своего компьютера.
 3. В WirePlay выберите «Игра» и нажмите «Подключить телефон по USB». Нажмите **Ctrl + ]** (на русской раскладке **Ctrl + Ъ**), чтобы показать панель. F10 открывает редактор клавиш, F8 захватывает мышь, Esc освобождает курсор.
 
-**Как обновить приложение?** Начиная с 0.5.14 нажмите «Проверить обновления». Если появится кнопка «Открыть выпуск», нажмите её и скачайте ZIP для Windows x64. В 0.5.13 откройте [страницу выпусков](https://github.com/KapOrlov/WirePlay/releases) вручную.
+**Как обновить приложение?** В 0.5.16 и новее нажмите «Проверить обновления» → «Скачать». WirePlay загрузит ZIP с официального GitHub в «Загрузки» и проверит размер и SHA-256. Нажмите кнопку повторно во время загрузки для отмены. Когда ZIP будет готов, нажмите «Показать в папке».
+
+В 0.5.14 и 0.5.15 нажмите «Проверить обновления» → «Открыть выпуск» и скачайте ZIP для Windows x64 на GitHub. В 0.5.13 откройте [страницу выпусков](https://github.com/KapOrlov/WirePlay/releases) вручную.
 
 Закройте WirePlay и распакуйте новую версию в отдельную папку. Чтобы сохранить раскладки и настройки, скопируйте из старой папки `profiles`, `settings.ini` и `dex.ini`, если они есть, рядом с новым `WirePlay.exe`. Запустите его и проверьте номер версии. Если вы пользуетесь ярлыком, обновите его путь.
 
@@ -59,7 +61,7 @@ WirePlay показывает экран телефона на компьюте�
 <details>
 <summary>Какие данные получает GitHub?</summary>
 
-WirePlay проверяет обновления при первом открытии главного окна и затем не чаще раза в сутки, пока оно открыто и не свёрнуто. Выключите «Проверять раз в сутки», чтобы оставить только ручную проверку. Скачивание и установка выполняются вручную.
+WirePlay проверяет обновления при первом открытии главного окна и затем не чаще раза в сутки, пока оно открыто и не свёрнуто. Выключите «Проверять раз в сутки», чтобы оставить только ручную проверку. Проверка сама ничего не скачивает. Загрузка начинается по нажатию кнопки. Установка выполняется вручную.
 
 При проверке GitHub получает IP-адрес, версию WirePlay и сетевые данные запроса. Программа не отправляет на GitHub изображение с телефона, содержимое буфера обмена, раскладки или журналы. Перед публикацией сообщения об ошибке уберите личные данные.
 
@@ -71,7 +73,7 @@ WirePlay проверяет обновления при первом откры�
 
 Исходный код WirePlay закрыт. Продажа, изменение и повторная раздача файлов программы, в том числе бесплатно, запрещены с учётом исключений из [лицензии](LICENSE.txt). При первом запуске после ознакомления с условиями вы принимаете их.
 
-WirePlay использует FFmpeg и libusb на условиях GNU LGPL 2.1 или более поздней версии. [Исходники этих библиотек и сценарии сборки](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.15/WirePlay-0.5.15-third-party-sources.zip) доступны отдельно.
+WirePlay использует FFmpeg и libusb на условиях GNU LGPL 2.1 или более поздней версии. [Исходники этих библиотек и сценарии сборки](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.16/WirePlay-0.5.16-third-party-sources.zip) доступны отдельно.
 
 © 2026 KapOrlov
 
@@ -102,9 +104,11 @@ WirePlay mirrors your Android screen on a Windows PC over USB. Open a game on yo
 2. Turn on USB debugging in Android developer options. Connect your phone using a USB data cable. Only authorize a computer you trust.
 3. Select Игра and click Подключить телефон по USB. Press **Ctrl + ]** to show the toolbar, F10 to map keys, F12 to type, F8 to capture the mouse and Esc to release it.
 
-**Already using WirePlay?** Starting with 0.5.14, click Проверить обновления (Check for updates). If a newer version is available, click Открыть выпуск (Open release). For 0.5.13, go directly to [Releases](https://github.com/KapOrlov/WirePlay/releases).
+**Already using WirePlay?** In 0.5.16 and later, click Проверить обновления (Check for updates) → Скачать (Download). WirePlay saves the ZIP from the official GitHub release to Downloads and checks its size and SHA-256. Click the button again during download to cancel. Once ready, click Показать в папке (Show in folder).
 
-Download the Windows x64 ZIP, close WirePlay and extract the new version into a separate folder. Copy your old `profiles` folder, `settings.ini` and `dex.ini`, if present, next to the new `WirePlay.exe`. Run it and check the version. Update your shortcut if you use one.
+In 0.5.14 and 0.5.15, click Проверить обновления → Открыть выпуск (Open release) to download the Windows x64 ZIP on GitHub. For 0.5.13, go directly to [Releases](https://github.com/KapOrlov/WirePlay/releases).
+
+Close WirePlay and extract the new version into a separate folder. Copy your old `profiles` folder, `settings.ini` and `dex.ini`, if present, next to the new `WirePlay.exe`. Run it and check the version. Update your shortcut if you use one.
 
 ### Found a bug or have an idea?
 
@@ -113,7 +117,7 @@ Download the Windows x64 ZIP, close WirePlay and extract the new version into a 
 <details>
 <summary>What information does GitHub receive?</summary>
 
-WirePlay checks for updates on first launch and at most once every 24 hours while its main window is open and not minimized. Turn off Проверять раз в сутки to switch to manual checks. Downloads and installation are manual.
+WirePlay checks for updates on first launch and at most once every 24 hours while its main window is open and not minimized. Turn off Проверять раз в сутки to switch to manual checks. Downloads start only when requested. Installation is manual.
 
 GitHub receives your IP address, WirePlay version and network request data. WirePlay does not send GitHub your phone screen, clipboard, key mappings or logs. Remove personal information before posting an issue.
 
@@ -123,7 +127,7 @@ GitHub receives your IP address, WirePlay version and network request data. Wire
 
 Share only the [official releases page](https://github.com/KapOrlov/WirePlay/releases). WirePlay is free to download and closed source. Selling, modifying or redistributing the program, even for free, is prohibited subject to the exceptions in the [license](LICENSE.txt). You accept the terms by running the program after reviewing them.
 
-WirePlay uses FFmpeg and libusb under GNU LGPL 2.1 or later. Their [source code and build scripts](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.15/WirePlay-0.5.15-third-party-sources.zip) are available separately.
+WirePlay uses FFmpeg and libusb under GNU LGPL 2.1 or later. Their [source code and build scripts](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.16/WirePlay-0.5.16-third-party-sources.zip) are available separately.
 
 © 2026 KapOrlov
 
