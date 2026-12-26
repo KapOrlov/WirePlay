@@ -1,60 +1,120 @@
-<p align="center"><img src="images/WirePlay.png" width="100" height="100" alt=""></p>
-<h1 align="center">WirePlay</h1>
-<p align="center"><b>Экран Android и управление с ПК по USB</b><br>Windows x64 · C# · .NET Framework 4.8 · 0.5.14</p>
+# WirePlay
 
-WirePlay выводит экран телефона на ПК, передаёт звук и превращает клавиатуру с мышью в одновременные касания. Для каждой игры можно настроить свой профиль. Доступны режим работы с файлами и отдельный рабочий стол на совместимых устройствах Samsung.
+<div lang="ru">
 
-*Mirror and control Android over USB on Windows. Map keyboard and mouse input to touch gestures, transfer files, and use a separate desktop on supported Samsung devices. The current UI is in Russian.*
+**Бесплатная тестовая версия** · Windows x64 · Android по USB · [English](#english)
 
-<p align="center"><img src="images/launcher.png" width="650" alt="Окно WirePlay с выбором режима, разрешения, частоты кадров и профиля"></p>
+<p align="center">
+  <a href="https://github.com/KapOrlov/WirePlay/releases/download/v0.5.14/WirePlay-0.5.14-win64.zip"><img src="images/download.png" width="232" alt="Скачать WirePlay 0.5.14 для Windows x64 · Download WirePlay for Windows"></a>
+</p>
 
-## Скачать WirePlay
+<p align="center">Распакуйте ZIP целиком и запустите <strong>WirePlay.exe</strong>.<br>
+<a href="#как-подключить-телефон">Пошаговая инструкция</a> · <a href="LICENSE.txt">Лицензия</a></p>
 
-**[Официальные выпуски KapOrlov для Windows x64](https://github.com/KapOrlov/WirePlay/releases)**
+WirePlay показывает экран телефона на компьютере. Подключите Android по USB, откройте игру и назначьте клавиши на экранные кнопки. Например, можно двигаться по диагонали с помощью W и D и одновременно наводить навык мышью.
 
-Для запуска выберите ZIP с окончанием «win64.zip» и распакуйте его целиком. Сохраняйте WirePlay.exe и папку engine вместе. Для ознакомления с управлением выберите «Проверить без телефона».
+Все функции бесплатны. Интерфейс на русском языке. Попробовать управление можно даже без телефона.
 
-## Обновления
+<p align="center">
+  <a href="images/launcher.png"><img src="images/launcher.png" width="31%" alt="Игра и управление · Game controls"></a>
+  &nbsp;
+  <a href="images/dex.png"><img src="images/dex.png" width="31%" alt="Второй экран Samsung DeX · Samsung DeX desktop"></a>
+  &nbsp;
+  <a href="images/files.png"><img src="images/files.png" width="31%" alt="Передача файлов · File transfer"></a>
+</p>
 
-Начиная с 0.5.14 кнопка **Проверить обновления** ищет опубликованные версии для Windows x64, включая тестовые. Кнопка **GitHub** открывает страницу проекта. Если есть новая версия, **Открыть выпуск** ведёт к её описанию и файлам.
+<p align="center"><em>Игра, Samsung DeX и файлы · <span lang="en">Game, Samsung DeX and Files</span></em></p>
 
-Флажок **Проверять раз в сутки** включён по умолчанию. Запрос к API GitHub выполняется при первом открытии главного окна и затем не чаще раза в 24 часа, пока окно открыто и не свёрнуто. Проверку можно отключить. В запросе передаётся версия клиента. Журналы, профили и данные телефона не передаются. Кнопку ручной проверки можно использовать в любое время.
+## Что можно сделать в WirePlay
 
-**Установка вручную.** Скачайте ZIP с окончанием «win64.zip» с [официальной страницы выпусков](https://github.com/KapOrlov/WirePlay/releases), закройте старую программу и распакуйте архив в отдельную папку. Из старой папки WirePlay скопируйте каталог profiles и файлы settings.ini и dex.ini, если они есть, рядом с новым WirePlay.exe. Обновите путь ярлыка, если им пользуетесь. Переход с 0.5.13 выполняется вручную.
+- **Настроить ходьбу и прицеливание.** Выберите «Игра → MMORPG». После подключения нажмите F10, затем F5 и щёлкните по центру игрового джойстика. Потяните за край круга, чтобы изменить радиус. Назначьте на навык клавишу 1 и убедитесь, что рядом с ней появилась стрелка ↗. Нажмите F10 и F8. Удерживайте 1, ведите мышью и двигайтесь с помощью WASD. Shift увеличивает ход стика.
+- **Посмотреть частоту кадров.** Выберите «Нативное» и лимит 120 FPS. Во время игры нажмите F9. Вверху появятся размер изображения и частота вывода на ПК. Фактическая частота зависит от игры, телефона и компьютера.
+- **Открыть второй экран.** На совместимом Samsung выберите «Samsung DeX», задайте разрешение и нажмите «Открыть второй экран по USB». Набор возможностей зависит от прошивки.
+- **Скопировать файл на ПК.** Выберите «Файлы», подключите телефон, выделите нужный файл и нажмите «На ПК…». Если трансляция не нужна, оставьте «Показывать экран» выключенным.
 
-## Лицензия
+## Как подключить телефон
 
-© 2026 KapOrlov. WirePlay можно использовать бесплатно. На сайтах, форумах, в социальных сетях и мессенджерах делитесь только [ссылкой на официальную страницу выпусков](https://github.com/KapOrlov/WirePlay/releases). Продавать, изменять, пересылать или повторно размещать файлы WirePlay нельзя, даже если вы ничего не изменили и отдаёте их бесплатно.
+1. На компьютере нажмите зелёную кнопку [«Скачать ZIP»](#wireplay). Прочитайте [лицензию](LICENSE.txt), распакуйте архив целиком и откройте `WirePlay.exe`. Оставьте папку `engine` рядом с программой.
+2. На телефоне включите отладку по USB в настройках разработчика. Подключите телефон кабелем с передачей данных. Разрешите отладку только для своего компьютера.
+3. В WirePlay выберите «Игра» и нажмите «Подключить телефон по USB». Нажмите **Ctrl + ]** (на русской раскладке **Ctrl + Ъ**), чтобы показать панель. F10 открывает редактор клавиш, F8 захватывает мышь, Esc освобождает курсор.
 
-Настройки и раскладки можно менять. На сторонние библиотеки распространяются их собственные лицензии. Подробные условия и исключения указаны в [лицензии WirePlay](LICENSE.txt).
+**Как обновить приложение?** Начиная с 0.5.14 нажмите «Проверить обновления». Если появится кнопка «Открыть выпуск», нажмите её и скачайте ZIP для Windows x64. В 0.5.13 откройте [страницу выпусков](https://github.com/KapOrlov/WirePlay/releases) вручную.
 
-## Подключение
+Закройте WirePlay и распакуйте новую версию в отдельную папку. Чтобы сохранить раскладки и настройки, скопируйте из старой папки `profiles`, `settings.ini` и `dex.ini`, если они есть, рядом с новым `WirePlay.exe`. Запустите его и проверьте номер версии. Если вы пользуетесь ярлыком, обновите его путь.
 
-1. Для трансляции подключите телефон кабелем с передачей данных. Включите отладку по USB и подтвердите подключение своего ПК на телефоне.
-2. Выберите **Игра**, режим управления и **Подключить телефон по USB**. Нажмите **F10**, чтобы разместить кнопки.
+## Нашли ошибку или хотите что-то предложить?
 
-В режиме **Нативное** WirePlay запрашивает исходный размер экрана. По умолчанию выбран лимит 120 FPS. Реальная частота зависит от игры, устройства и передачи кадров. Строка F9 показывает частоту вывода на ПК. При недоступности NVDEC клиент может использовать CPU.
+[Напишите на GitHub](https://github.com/KapOrlov/WirePlay/issues/new). Укажите версии WirePlay, Windows и Android, выбранный режим и шаги, после которых возникла проблема. Если не работает сочетание клавиш, укажите, в каком порядке вы их нажимали и был ли включён захват мыши.
 
-## Управление
+<details>
+<summary>Какие данные получает GitHub?</summary>
 
-| Действие | Клавиши |
-| --- | --- |
-| Показать или скрыть панель | Ctrl + ] или Ctrl + Ъ |
-| Настроить раскладку | F10 |
-| Добавить блок ходьбы | F5 в редакторе, затем щелчок по центру стика |
-| Двигаться по диагонали, увеличить радиус | W + D, удерживать Shift |
-| Назначить ЛКМ и ПКМ | F2 и F3 в редакторе |
-| Захватить мышь, освободить курсор | F8, Esc |
-| Включить статистику, измерить отклик | F9, F6 |
-| Полный экран, текст, метки | F11, F12, F7 |
+WirePlay проверяет обновления при первом открытии главного окна и затем не чаще раза в сутки, пока оно открыто и не свёрнуто. Снимите флажок «Проверять раз в сутки», чтобы оставить только ручную проверку. Скачивание и установка выполняются вручную.
 
-**Обычный** подходит для отдельных нажатий и перетаскивания. В **Шутере** мышь отвечает за обзор. В **MMORPG** удерживайте кнопку навыка с меткой ↗, направляйте его мышью и отпускайте для применения. WASD работает отдельно. Привязки хранятся по режимам и ориентациям экрана.
+При проверке GitHub получает IP-адрес, версию WirePlay и сетевые данные запроса. Программа не отправляет на GitHub изображение с телефона, содержимое буфера обмена, раскладки или журналы. Перед публикацией сообщения об ошибке уберите личные данные.
 
-## Данные и диагностика
+</details>
 
-Настройки, раскладки и диагностические журналы сохраняются рядом с приложением. Общий буфер обмена включается отдельно и передаёт новый текст в обе стороны. При отправке отчёта удаляйте личные данные и идентификаторы устройств.
+## Как поделиться приложением
 
-Подробное руководство и уведомления о сторонних компонентах находятся в ZIP программы. В этом репозитории размещены описание, изображения и условия использования. Для установки используйте только раздел Releases.
+Отправьте друзьям [ссылку на официальную страницу выпусков](https://github.com/KapOrlov/WirePlay/releases). Там они смогут скачать WirePlay бесплатно.
 
+Исходный код WirePlay закрыт. Продажа, изменение и повторная раздача файлов программы, в том числе бесплатно, запрещены с учётом исключений из [лицензии](LICENSE.txt). При первом запуске после ознакомления с условиями вы принимаете их.
 
-WirePlay использует FFmpeg и libusb на условиях GNU LGPL 2.1 или более поздней версии. Архив с [исходниками сторонних библиотек](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.14/WirePlay-0.5.14-third-party-sources.zip) приложен к выпуску.
+WirePlay использует FFmpeg и libusb на условиях GNU LGPL 2.1 или более поздней версии. [Исходники этих библиотек и сценарии сборки](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.14/WirePlay-0.5.14-third-party-sources.zip) доступны отдельно.
+
+© 2026 KapOrlov
+
+</div>
+
+---
+
+<div lang="en">
+
+## English
+
+[Download for Windows ↑](#wireplay) · [Русский](#wireplay)
+
+WirePlay mirrors your Android screen on a Windows PC over USB. Open a game on your phone and map keyboard keys to its touch controls. You can move diagonally with W and D while aiming a skill with the mouse.
+
+**All features are free.** This is a test version for 64-bit Windows. The interface is in Russian. Select **Проверить без телефона** to try the controls without connecting a phone.
+
+### Try it out
+
+- **Move and aim at the same time.** Select Игра → MMORPG. Once connected, press F10, then F5 and click the center of the virtual joystick. Drag the rim to adjust its radius. Bind 1 to a skill marked ↗. Press F10 to finish and F8 to capture the mouse. Hold 1 to aim with the mouse while moving with WASD. Hold Shift to extend the joystick range.
+- **Check the frame rate.** Select Нативное (native resolution) and a 120 FPS limit. Press F9 to see the picture size and frame rate on the PC. Actual performance depends on your game, phone and computer.
+- **Use a second screen.** On supported Samsung devices, select Samsung DeX, pick a resolution and click Открыть второй экран по USB. Available features depend on the phone firmware.
+- **Copy a file.** Select Файлы, connect the phone, select a file and click На ПК… to save a copy on your computer.
+
+### Connect or update
+
+1. Click the green [Download button](#wireplay). Read the [license in Russian](LICENSE.txt), extract the entire ZIP and run `WirePlay.exe`. Keep the `engine` folder next to it.
+2. Turn on USB debugging in Android developer options. Connect your phone using a USB data cable. Only authorize a computer you trust.
+3. Select Игра and click Подключить телефон по USB. Press **Ctrl + ]** to show the toolbar, F10 to map keys, F8 to capture the mouse and Esc to release it.
+
+**Already using WirePlay?** Starting with 0.5.14, click Проверить обновления (Check for updates). If a newer version is available, click Открыть выпуск (Open release). For 0.5.13, go directly to [Releases](https://github.com/KapOrlov/WirePlay/releases).
+
+Download the Windows x64 ZIP, close WirePlay and extract the new version into a separate folder. Copy your old `profiles` folder, `settings.ini` and `dex.ini`, if present, next to the new `WirePlay.exe`. Run it and check the version. Update your shortcut if you use one.
+
+### Found a bug or have an idea?
+
+[Open an issue](https://github.com/KapOrlov/WirePlay/issues/new). Include your WirePlay, Windows and Android versions, the mode you selected and the steps to reproduce the problem.
+
+<details>
+<summary>What information does GitHub receive?</summary>
+
+WirePlay checks for updates on first launch and at most once every 24 hours while its main window is open and not minimized. Clear Проверять раз в сутки to switch to manual checks. Downloads and installation are manual.
+
+GitHub receives your IP address, WirePlay version and network request data. WirePlay does not send GitHub your phone screen, clipboard, key mappings or logs. Remove personal information before posting an issue.
+
+</details>
+
+### Share WirePlay
+
+Share only the [official releases page](https://github.com/KapOrlov/WirePlay/releases). WirePlay is free to download and closed source. Selling, modifying or redistributing the program, even for free, is prohibited subject to the exceptions in the [license](LICENSE.txt). You accept the terms by running the program after reviewing them.
+
+WirePlay uses FFmpeg and libusb under GNU LGPL 2.1 or later. Their [source code and build scripts](https://github.com/KapOrlov/WirePlay/releases/download/v0.5.14/WirePlay-0.5.14-third-party-sources.zip) are available separately.
+
+© 2026 KapOrlov
+
+</div>
