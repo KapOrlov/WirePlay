@@ -1,0 +1,9 @@
+# Only the public project description and artwork belong in Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE.txt
+!/images/
+!/images/WirePlay.png
+!/images/launcher.png
